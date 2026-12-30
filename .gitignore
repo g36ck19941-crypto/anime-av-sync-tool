@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.mp4
+*.mkv
+*.mov
+*.m4v
+*.avi
+*.webm
+*.ts
+*.flv
+*.bak*
+*_fixed*
+*.tmp_syncfix*
+*.log
+.DS_Store
+Thumbs.db
